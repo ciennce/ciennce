@@ -17,7 +17,9 @@
 ---
 
 ### 🔗 Connect with me
-
+<p align="left">
+<a href="https://linkedin.com/in/maximilian-hoppe-a8204542b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maximilian-hoppe-a8204542b" height="30" width="40" /></a>
+</p>
 <p>
   <a href="https://github.com/ciennce">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40">
